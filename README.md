@@ -21,7 +21,7 @@ Written in **simple English**, for learners from all over the world.
 | 00 | [Cloud Fundamentals](00-cloud-fundamentals/README.md) | Life before cloud, what is cloud computing, virtualization, IaaS / PaaS / SaaS, deployment models, shared responsibility, Regions and AZs | Ready |
 | 01 | [AWS Account Setup and IAM](01-iam-and-account-setup/README.md) | Free Tier, root user and MFA, budgets, IAM users, groups, roles, policies, Identity Center, CLI with aws login | Ready |
 | 02 | [Networking](02-networking/README.md) | VPC, CIDR, Subnets, IGW, NAT Gateway, Security Groups vs NACLs, Peering, Transit Gateway, Endpoints, **Load Balancers (ALB, NLB, GWLB)** | Ready |
-| 03 | Compute | EC2, EBS, AMI, Auto Scaling, Lambda | Coming soon |
+| 03 | [Compute](03-compute/README.md) | **EC2** (instance types, AMIs, EBS, user data, IMDSv2, pricing), Auto Scaling, Lambda | In progress |
 | 04 | Storage | S3, EFS | Coming soon |
 | 05 | Database | RDS, DynamoDB | Coming soon |
 | 06 | Security | KMS, Secrets Manager, CloudTrail, GuardDuty | Coming soon |

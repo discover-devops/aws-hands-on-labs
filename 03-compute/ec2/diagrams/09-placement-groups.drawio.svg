@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="2200px" height="1100px" viewBox="0 0 2200 1100" content="&lt;mxfile host=&quot;drawio&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;09-placement-groups&quot; name=&quot;09-placement-groups&quot;&gt;&lt;mxGraphModel dx=&quot;2200&quot; dy=&quot;1100&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;2200&quot; pageHeight=&quot;1100&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;c3&quot; value=&quot;Placement groups: control where instances run&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=40;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;0&quot; y=&quot;10&quot; width=&quot;2200&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c4&quot; value=&quot;Cluster&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#DAE8FC;strokeColor=#4A6FA5;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;40&quot; y=&quot;110&quot; width=&quot;680&quot; height=&quot;760&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c5&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;120&quot; y=&quot;220&quot; width=&quot;520&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c6&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;150&quot; y=&quot;250&quot; width=&quot;220&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c7&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;390&quot; y=&quot;250&quot; width=&quot;220&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c8&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;150&quot; y=&quot;430&quot; width=&quot;220&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c9&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;390&quot; y=&quot;430&quot; width=&quot;220&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c10&quot; value=&quot;Same rack, low latency.&amp;lt;br&amp;gt;HPC, ML training.&amp;lt;br&amp;gt;One rack = one risk.&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;60&quot; y=&quot;680&quot; width=&quot;640&quot; height=&quot;170&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c11&quot; value=&quot;Spread&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#D5E8D4;strokeColor=#5A8A3C;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;760&quot; y=&quot;110&quot; width=&quot;680&quot; height=&quot;760&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c12&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;800&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c13&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;810&quot; y=&quot;360&quot; width=&quot;170&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c14&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1010&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c15&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1020&quot; y=&quot;360&quot; width=&quot;170&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c16&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1220&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c17&quot; value=&quot;EC2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1230&quot; y=&quot;360&quot; width=&quot;170&quot; height=&quot;150&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c18&quot; value=&quot;Each on its own rack.&amp;lt;br&amp;gt;Max 7 per AZ per group.&amp;lt;br&amp;gt;Critical instances.&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;780&quot; y=&quot;680&quot; width=&quot;640&quot; height=&quot;170&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c19&quot; value=&quot;Partition&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFE6CC;strokeColor=#B07800;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1480&quot; y=&quot;110&quot; width=&quot;680&quot; height=&quot;760&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c20&quot; value=&quot;P1&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1520&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c21&quot; value=&quot;P2&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1730&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c22&quot; value=&quot;P3&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;strokeWidth=2;fillColor=#F5F5F5;strokeColor=#555555;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1940&quot; y=&quot;220&quot; width=&quot;190&quot; height=&quot;420&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c23&quot; value=&quot;Groups of racks.&amp;lt;br&amp;gt;Kafka, Cassandra,&amp;lt;br&amp;gt;Hadoop.&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1500&quot; y=&quot;680&quot; width=&quot;640&quot; height=&quot;170&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c24&quot; value=&quot;Cluster = speed.  Spread = maximum isolation.  Partition = big distributed systems.&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;40&quot; y=&quot;920&quot; width=&quot;2120&quot; height=&quot;120&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs/>
+<g>
+<rect x="0" y="0" width="2200" height="1100" fill="#FFFFFF"/>
+<text xml:space="preserve" x="1100.0" y="54.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="40" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="1100.0" dy="0.0">Placement groups: control where instances run</tspan></text>
+<rect x="41.5" y="111.5" width="678" height="758" rx="8" fill="#DAE8FC"/>
+<path d="M39.2,108.5 C278.0,107.3 512.7,108.3 720.7,108.1" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M38.0,109.7 C275.4,111.8 511.1,106.4 718.1,108.2" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M720.6,112.0 C724.3,373.5 723.3,640.6 720.3,869.5" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M718.4,108.3 C716.1,376.0 720.1,641.4 719.2,871.4" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M720.2,868.1 C482.9,867.7 241.2,869.2 38.1,868.7" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M719.8,869.1 C480.3,870.3 245.0,873.3 41.3,870.9" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M41.0,869.1 C40.7,604.9 39.0,336.5 42.1,108.3" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M38.0,870.7 C42.1,603.1 41.8,339.2 41.2,110.3" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="56.0" y="148.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="56.0" dy="0.0">Cluster</tspan></text>
+<rect x="121.5" y="221.5" width="518" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M120.4,219.8 C302.5,221.9 481.6,222.9 641.5,222.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M120.6,222.2 C302.0,222.4 481.4,219.7 641.4,219.1" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M638.5,218.3 C635.4,364.3 637.3,517.3 638.1,641.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M638.2,219.8 C641.4,370.4 637.8,514.4 640.2,641.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M639.4,641.7 C455.7,638.4 275.1,639.3 122.0,638.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M640.4,639.0 C456.4,639.7 278.2,641.0 117.8,639.6" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M120.1,640.5 C123.5,494.9 123.6,347.2 120.8,218.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M119.5,639.6 C115.6,489.5 116.3,343.6 118.3,220.6" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="380.0" y="440.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="380.0" dy="0.0"></tspan></text>
+<rect x="151.5" y="251.5" width="218" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M149.3,248.0 C222.9,247.2 298.8,251.1 367.8,248.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M150.5,248.5 C225.9,246.0 305.9,252.7 368.9,249.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M369.9,249.9 C368.5,300.7 370.3,352.1 368.2,398.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M367.9,252.0 C368.9,300.9 369.6,356.9 370.1,398.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M371.6,400.9 C291.2,402.4 216.0,401.9 148.9,399.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M369.3,398.8 C295.6,402.2 219.1,402.9 151.4,402.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M148.8,400.1 C146.6,345.7 148.0,294.5 149.4,247.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M152.0,399.8 C154.3,347.4 150.6,295.1 151.9,252.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="260.0" y="335.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="260.0" dy="0.0">EC2</tspan></text>
+<rect x="391.5" y="251.5" width="218" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M388.7,248.7 C468.8,249.6 545.1,253.0 610.5,251.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M388.2,250.7 C468.3,250.7 542.4,253.2 611.8,251.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M609.3,251.3 C609.8,305.4 612.4,353.4 612.1,399.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M608.4,248.5 C607.8,303.6 613.2,356.3 611.8,401.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M609.3,400.2 C535.5,400.5 454.9,401.7 388.4,397.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M609.7,401.6 C531.5,399.1 455.0,400.2 391.4,398.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M388.9,399.6 C388.0,347.7 389.0,298.2 388.4,251.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M389.7,401.8 C389.9,346.3 389.6,294.1 390.0,250.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="500.0" y="335.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="500.0" dy="0.0">EC2</tspan></text>
+<rect x="151.5" y="431.5" width="218" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M147.8,431.3 C226.7,431.2 301.1,430.4 368.6,429.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M150.2,431.3 C224.7,429.3 304.9,430.6 368.3,430.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M370.3,431.1 C371.4,483.2 371.4,536.1 371.8,579.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M369.8,430.1 C370.8,485.2 372.1,535.2 369.9,581.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M370.3,582.0 C290.9,580.3 214.0,577.6 151.5,578.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M368.1,580.7 C289.7,582.7 217.5,578.8 151.2,581.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M151.7,582.1 C150.2,529.5 152.1,478.7 148.8,432.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M148.5,579.7 C147.5,526.1 150.7,472.0 150.1,429.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="260.0" y="515.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="260.0" dy="0.0">EC2</tspan></text>
+<rect x="391.5" y="431.5" width="218" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M390.2,429.7 C467.3,429.7 539.4,433.0 607.9,429.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M391.3,432.1 C463.8,433.0 541.5,427.2 608.3,429.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M609.7,431.8 C608.5,485.4 611.2,535.8 611.4,578.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M608.2,428.1 C607.0,483.3 610.7,535.7 610.8,579.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M608.2,581.6 C530.8,580.4 454.5,584.7 388.1,581.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M609.0,578.4 C529.5,576.1 452.5,576.5 390.1,578.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M389.2,579.1 C389.9,525.0 389.8,471.7 391.1,429.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M388.9,577.9 C388.1,526.1 392.6,472.5 391.0,430.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="500.0" y="515.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="500.0" dy="0.0">EC2</tspan></text>
+<text xml:space="preserve" x="380.0" y="741.2" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="380.0" dy="0.0">Same rack, low latency.</tspan><tspan x="380.0" dy="33.6">HPC, ML training.</tspan><tspan x="380.0" dy="33.6">One rack = one risk.</tspan></text>
+<rect x="761.5" y="111.5" width="678" height="758" rx="8" fill="#D5E8D4"/>
+<path d="M761.4,109.7 C998.0,110.4 1237.9,114.8 1440.0,111.5" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M759.3,111.5 C997.1,109.9 1232.9,107.9 1440.9,110.6" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1438.1,111.1 C1435.1,378.9 1441.6,642.6 1438.9,868.5" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1439.0,108.9 C1436.3,374.8 1437.2,645.2 1439.1,869.8" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1442.1,870.2 C1201.4,869.7 959.8,870.5 758.9,872.0" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1439.9,870.0 C1197.5,868.1 959.8,869.2 758.7,870.0" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M758.0,867.9 C759.1,602.5 760.8,337.8 759.1,108.8" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M761.0,871.7 C764.3,602.0 761.7,339.1 759.5,109.2" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="776.0" y="148.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="776.0" dy="0.0">Spread</tspan></text>
+<rect x="801.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M798.0,221.5 C867.3,223.1 931.3,221.0 991.7,220.6" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M800.0,221.5 C867.5,223.9 935.1,222.7 991.3,221.4" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M988.8,217.9 C985.5,368.1 989.0,514.0 988.4,639.4" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M990.6,220.8 C992.7,368.7 990.2,513.0 990.0,637.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M990.7,638.1 C921.6,636.9 859.4,636.8 801.0,638.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M991.1,642.1 C924.0,642.3 859.0,641.0 800.0,639.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M800.6,638.1 C801.8,489.8 799.6,340.8 798.4,218.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M798.1,639.0 C800.4,491.0 800.1,346.0 800.8,220.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="895.0" y="440.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="895.0" dy="0.0"></tspan></text>
+<rect x="811.5" y="361.5" width="168" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M809.9,358.3 C872.7,360.9 927.4,358.3 981.7,358.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M811.4,362.1 C868.7,363.5 927.6,360.4 979.8,359.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M978.4,360.1 C981.3,412.0 982.9,464.9 982.0,508.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M978.8,361.7 C976.7,412.9 979.4,463.1 979.9,507.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M978.4,509.3 C916.4,511.5 861.9,508.7 809.2,511.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M981.9,510.9 C921.6,509.7 865.6,510.1 811.8,509.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M809.4,509.7 C807.3,458.3 808.1,405.7 809.0,358.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M808.9,509.0 C808.7,458.6 811.6,405.3 810.0,358.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="895.0" y="444.8" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="895.0" dy="0.0">EC2</tspan></text>
+<rect x="1011.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M1010.6,221.8 C1078.9,218.4 1146.0,220.4 1201.9,220.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1011.1,220.6 C1079.6,217.4 1142.5,217.8 1199.1,218.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1199.1,221.1 C1201.4,365.7 1201.7,512.7 1202.1,638.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1198.5,218.5 C1198.6,364.4 1201.9,518.8 1198.7,641.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1199.8,638.4 C1131.9,635.7 1064.3,636.7 1008.6,638.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1200.3,641.7 C1133.5,641.1 1067.1,639.2 1011.1,639.6" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1008.1,639.0 C1009.5,492.8 1013.8,342.3 1012.1,218.4" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1009.0,638.9 C1012.8,495.0 1012.4,341.7 1009.6,219.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1105.0" y="440.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1105.0" dy="0.0"></tspan></text>
+<rect x="1021.5" y="361.5" width="168" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M1017.9,360.9 C1079.3,357.7 1139.0,362.6 1191.7,359.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1021.4,361.6 C1078.9,358.7 1141.0,360.7 1192.1,358.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1191.9,361.0 C1191.3,413.8 1188.7,467.5 1190.6,511.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1188.8,361.8 C1187.6,412.2 1190.8,465.9 1190.6,509.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1188.3,508.1 C1128.8,507.3 1071.1,506.9 1020.1,510.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1189.1,509.8 C1132.8,510.0 1070.6,509.0 1022.0,510.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1022.0,510.9 C1021.0,458.2 1019.6,402.6 1019.2,357.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1020.7,511.9 C1019.2,457.6 1020.3,402.6 1018.8,358.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1105.0" y="444.8" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1105.0" dy="0.0">EC2</tspan></text>
+<rect x="1221.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M1221.3,221.1 C1290.3,219.0 1355.4,217.7 1410.0,218.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1218.8,221.1 C1285.4,219.5 1350.2,221.2 1409.1,222.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1410.7,222.0 C1407.6,371.9 1406.3,510.7 1408.4,639.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1408.1,219.5 C1411.2,371.3 1414.1,513.7 1411.8,641.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1408.6,641.9 C1344.0,639.8 1276.5,638.1 1221.1,637.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1408.5,637.8 C1345.1,636.0 1278.8,637.0 1219.0,639.3" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1219.4,641.4 C1216.5,493.6 1219.8,349.6 1221.4,219.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1218.6,639.4 C1219.0,494.4 1223.0,340.7 1221.7,217.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1315.0" y="440.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1315.0" dy="0.0"></tspan></text>
+<rect x="1231.5" y="361.5" width="168" height="148" rx="14" fill="#FFFFFF"/>
+<path d="M1228.0,358.1 C1290.2,360.6 1348.8,357.4 1401.8,358.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1232.0,360.5 C1289.4,359.4 1346.1,362.3 1399.0,361.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1401.8,360.6 C1400.5,412.0 1404.2,466.0 1402.0,507.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1399.5,358.9 C1401.7,410.2 1401.1,465.8 1399.7,510.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1401.4,511.2 C1340.6,509.7 1283.4,507.4 1230.5,509.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1398.7,511.1 C1336.6,510.4 1278.8,511.7 1228.9,508.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1231.7,512.1 C1228.7,458.2 1230.8,404.1 1229.0,358.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1228.8,509.6 C1230.7,459.3 1230.8,403.5 1230.5,360.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1315.0" y="444.8" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1315.0" dy="0.0">EC2</tspan></text>
+<text xml:space="preserve" x="1100.0" y="741.2" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="1100.0" dy="0.0">Each on its own rack.</tspan><tspan x="1100.0" dy="33.6">Max 7 per AZ per group.</tspan><tspan x="1100.0" dy="33.6">Critical instances.</tspan></text>
+<rect x="1481.5" y="111.5" width="678" height="758" rx="8" fill="#FFE6CC"/>
+<path d="M1481.5,109.1 C1721.0,106.8 1954.6,107.3 2160.3,109.4" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1478.5,111.7 C1716.3,114.8 1955.8,107.8 2160.3,109.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M2161.4,110.7 C2161.4,378.4 2164.6,644.3 2162.2,868.3" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M2158.0,109.1 C2161.9,375.6 2161.7,639.7 2158.3,868.6" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M2161.6,869.8 C1926.2,867.1 1684.5,871.7 1478.9,871.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M2158.8,869.4 C1918.7,870.0 1683.7,866.5 1478.4,868.7" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1477.9,869.2 C1477.4,600.6 1482.3,337.2 1480.8,108.6" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1478.1,868.2 C1479.7,599.7 1476.4,339.2 1479.5,110.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1496.0" y="148.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="1496.0" dy="0.0">Partition</tspan></text>
+<rect x="1521.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M1519.6,219.0 C1584.8,220.5 1651.4,220.6 1709.2,222.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1521.6,222.2 C1588.8,219.1 1649.9,222.3 1709.4,218.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1709.7,221.4 C1709.3,365.8 1705.7,516.0 1709.6,641.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1710.6,221.8 C1708.7,368.4 1706.1,513.2 1708.2,640.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1710.1,641.9 C1644.9,644.2 1573.9,638.2 1518.3,640.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1711.9,642.1 C1647.4,640.0 1580.1,640.0 1519.9,638.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1521.4,638.5 C1520.6,494.4 1523.9,342.2 1521.3,218.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1518.8,639.6 C1516.2,490.5 1521.5,348.7 1520.1,219.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1615.0" y="439.1" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1615.0" dy="0.0">P1</tspan></text>
+<rect x="1731.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M1728.0,220.3 C1797.7,217.0 1863.8,219.0 1921.1,218.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1730.6,219.1 C1796.3,220.6 1862.6,219.6 1919.6,220.4" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1917.9,220.5 C1920.7,369.2 1919.0,510.8 1920.0,638.8" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1919.9,218.3 C1916.1,365.3 1918.9,509.6 1918.4,639.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1920.6,638.2 C1854.3,636.4 1787.9,639.5 1731.0,641.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1922.0,638.4 C1856.8,641.7 1786.8,644.1 1731.6,642.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1730.0,642.0 C1732.9,497.2 1727.8,344.4 1731.8,218.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1731.1,638.5 C1733.9,488.8 1731.6,348.2 1731.7,219.0" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="1825.0" y="439.1" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1825.0" dy="0.0">P2</tspan></text>
+<rect x="1941.5" y="221.5" width="188" height="418" rx="14" fill="#F5F5F5"/>
+<path d="M1938.7,219.0 C2002.7,217.0 2070.5,221.9 2130.0,219.2" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1940.8,221.7 C2004.1,221.8 2073.1,220.5 2128.5,221.3" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M2131.6,220.2 C2128.0,371.7 2131.8,514.4 2130.4,641.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M2131.3,219.0 C2130.5,368.6 2131.4,511.3 2132.2,640.3" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M2131.1,638.0 C2065.6,641.4 1998.9,639.7 1941.4,638.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M2129.2,637.8 C2063.0,637.6 1995.4,640.8 1937.9,638.5" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1938.4,638.8 C1935.2,490.3 1936.8,343.0 1940.7,217.9" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<path d="M1938.8,640.4 C1940.3,492.6 1937.0,348.7 1940.4,218.7" fill="none" stroke="#555555" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="2035.0" y="439.1" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="2035.0" dy="0.0">P3</tspan></text>
+<text xml:space="preserve" x="1820.0" y="741.2" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="1820.0" dy="0.0">Groups of racks.</tspan><tspan x="1820.0" dy="33.6">Kafka, Cassandra,</tspan><tspan x="1820.0" dy="33.6">Hadoop.</tspan></text>
+<text xml:space="preserve" x="1100.0" y="990.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="1100.0" dy="0.0">Cluster = speed.  Spread = maximum isolation.  Partition = big distributed systems.</tspan></text>
+</g>
+</svg>
