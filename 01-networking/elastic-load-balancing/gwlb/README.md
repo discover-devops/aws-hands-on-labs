@@ -1,8 +1,8 @@
-# Gateway Load Balancer (GWLB) — Firewall Inspection on AWS Explained
+# Gateway Load Balancer (GWLB) - Firewall Inspection on AWS Explained
 
-[← Back to Elastic Load Balancing](../README.md)
+[<- Back to Elastic Load Balancing](../README.md)
 
-> 📝 **No hands-on lab here.** A GWLB needs a third-party virtual appliance (Palo Alto, Fortinet, Check Point, etc.) behind it. We focus on **why it exists** and **how the traffic flows**.
+> Note: **No hands-on lab here.** A GWLB needs a third-party virtual appliance (Palo Alto, Fortinet, Check Point, etc.) behind it. We focus on **why it exists** and **how the traffic flows**.
 
 ---
 
@@ -34,33 +34,33 @@ We need something that can **load balance a fleet of firewalls**, without changi
 
 ### How the traffic flows (inbound, from the internet)
 
-1. **User** → Internet → **Internet Gateway** of the MyBank VPC.
+1. **User** -> Internet -> **Internet Gateway** of the MyBank VPC.
 2. An **IGW route table** (edge association) says: *to reach the app subnet, go to the **GWLB endpoint***.
-3. **GWLB endpoint** → sends the packet privately to the **GWLB** in the appliance VPC.
+3. **GWLB endpoint** -> sends the packet privately to the **GWLB** in the appliance VPC.
 4. **GWLB** picks a healthy **firewall** and sends the packet to it, wrapped in **GENEVE (6081)**.
-5. The **firewall inspects** it. Allowed → sends it back to the GWLB. Blocked → dropped.
-6. **GWLB** → back to the **GWLB endpoint**.
-7. The endpoint subnet's route table → **app server** (or the ALB in front of it).
+5. The **firewall inspects** it. Allowed -> sends it back to the GWLB. Blocked -> dropped.
+6. **GWLB** -> back to the **GWLB endpoint**.
+7. The endpoint subnet's route table -> **app server** (or the ALB in front of it).
 8. The **reply** takes the same path back. The GWLB keeps **flow stickiness**, so both directions of a connection go through the **same firewall** (symmetric flow).
 
 ### Key facts
 
 | Feature | GWLB |
 |---|---|
-| OSI layer | **Layer 3** — listens for **all IP packets on all ports** |
+| OSI layer | **Layer 3** - listens for **all IP packets on all ports** |
 | Protocol to appliances | **GENEVE on UDP 6081** |
 | Listener | One listener, no port/protocol to choose |
 | Flow stickiness | 5-tuple (default), 3-tuple or 2-tuple |
 | Cross-zone load balancing | Off by default |
 | Security group | Not supported on the GWLB itself |
-| Who sells the appliances | AWS Marketplace partners (Palo Alto, Fortinet, Check Point, Cisco, …) |
+| Who sells the appliances | AWS Marketplace partners (Palo Alto, Fortinet, Check Point, Cisco, ...) |
 
 ### "Bump-in-the-wire"
 
 GWLB is **transparent**. The user and the server don't know a firewall is in the middle.
 The source and destination IPs stay the same. That's why it's called a **bump in the wire**.
 
-### ALB / NLB vs GWLB — the main difference
+### ALB / NLB vs GWLB - the main difference
 
 - **ALB / NLB** are the **destination** of the traffic: users connect **to** them.
 - **GWLB** is **in the path** of the traffic: packets pass **through** it on the way to the real destination.
@@ -71,17 +71,17 @@ The source and destination IPs stay the same. That's why it's called a **bump in
 - **IDS / IPS**, deep packet inspection, compliance needs (banks, insurance, government).
 - When you want to **scale** a third-party firewall fleet with health checks and no single point of failure.
 
-> If you only need AWS-managed firewall rules, look at **AWS Network Firewall** — it uses GWLB technology under the hood, but AWS manages the appliances for you.
+> If you only need AWS-managed firewall rules, look at **AWS Network Firewall** - it uses GWLB technology under the hood, but AWS manages the appliances for you.
 
 ---
 
-### 🚀 Keep Learning with Rahul Chaubey
+### Keep Learning with Rahul Chaubey
 
-| | |
+| Channel | Link |
 |---|---|
-| ▶️ **YouTube** | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
-| 🌐 **Website** | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
-| 💬 **Telegram** | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
-| 💼 **LinkedIn** | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
+| YouTube | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
+| Website | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
+| Telegram | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
+| LinkedIn | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
 
-⭐ If this repo helped you, give it a star — it helps other learners find it.
+If this repo helped you, give it a star. It helps other learners find it.

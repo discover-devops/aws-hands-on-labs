@@ -1,19 +1,19 @@
-# AWS Elastic Load Balancing (ELB) — ALB, NLB and GWLB Explained with Diagrams and Hands-On Labs
+# AWS Elastic Load Balancing (ELB) - ALB, NLB and GWLB Explained with Diagrams and Hands-On Labs
 
-> **Context → Concept → Lab.** Read the concept first. Then build it yourself in the AWS Console.
+> **Context -> Concept -> Lab.** Read the concept first. Then build it yourself in the AWS Console.
 
 Our example app for this whole module is **MyBank**, a simple net-banking web page.
 We start with one server, see what breaks, and then fix it step by step with a load balancer.
 
 ---
 
-## 📚 What you will learn
+## What you will learn
 
 1. [Life without a load balancer](#1-life-without-a-load-balancer)
 2. [What a load balancer does](#2-what-a-load-balancer-does)
 3. [Building blocks common to every load balancer](#3-building-blocks-common-to-every-load-balancer)
-4. [Health checks — how the load balancer knows a server is healthy](#4-health-checks)
-5. [Where the load balancer sits — the traffic flow](#5-where-the-load-balancer-sits--traffic-flow)
+4. [Health checks - how the load balancer knows a server is healthy](#4-health-checks)
+5. [Where the load balancer sits - the traffic flow](#5-where-the-load-balancer-sits--traffic-flow)
 6. [Layer 4 vs Layer 7](#6-layer-4-vs-layer-7)
 7. [The 3 types: ALB, NLB, GWLB](#7-the-3-types-of-load-balancer)
 8. [When to use what](#8-when-to-use-what)
@@ -37,7 +37,7 @@ MyBank starts small. One EC2 instance. Users type the server's public IP (or a d
 | **Single point of failure** | The server crashes or you patch it. The whole bank is down. |
 | **No scaling** | Salary day. 10x users log in. One server gets overloaded and becomes slow. |
 | **IP address changes** | You stop and start the instance. The public IP changes. Users can't reach you. |
-| **You add a 2nd server — now what?** | You have 2 IPs. Which one should users use? Who decides? |
+| **You add a 2nd server - now what?** | You have 2 IPs. Which one should users use? Who decides? |
 | **No one checks health** | If the app hangs but the server is "running", users still get sent to it. |
 
 We need **one single entry point** that spreads traffic to many servers and stops sending traffic to broken ones.
@@ -70,7 +70,7 @@ Every AWS load balancer (ALB, NLB, GWLB) is built from the same pieces.
 |---|---|---|
 | **Load balancer** | The front door. Has a DNS name. Lives in 2+ subnets (2+ AZs). | `mybank-alb` |
 | **Listener** | "What do I listen on?" A **protocol + port**. | `HTTP : 80` |
-| **Rule** (ALB only) | "If the request looks like X, send it to Y." | `/loans/*` → loans servers |
+| **Rule** (ALB only) | "If the request looks like X, send it to Y." | `/loans/*` -> loans servers |
 | **Default action** | What to do when no rule matches. | Forward to `mybank-tg` |
 | **Target group** | A **group of backends** that do the same job. Has its own health check. | `mybank-tg` |
 | **Target** | One backend inside a target group. Can be an EC2 instance, an IP address, or a Lambda (ALB only). | Server A, Server B |
@@ -78,7 +78,7 @@ Every AWS load balancer (ALB, NLB, GWLB) is built from the same pieces.
 The flow is always:
 
 ```
-Client  →  Listener (protocol:port)  →  Rule  →  Target group  →  Healthy target
+Client  ->  Listener (protocol:port)  ->  Rule  ->  Target group  ->  Healthy target
 ```
 
 ### Other common settings (good to know)
@@ -101,8 +101,8 @@ Client  →  Listener (protocol:port)  →  Rule  →  Target group  →  Health
 
 Every few seconds the load balancer sends a small request to each target, for example `GET /health.html`.
 
-- Target answers **200 OK** in time → a ✅ **success**.
-- Target answers 404 / 500, or doesn't answer in time → a ❌ **failure**.
+- Target answers **200 OK** in time -> a **success**.
+- Target answers 404 / 500, or doesn't answer in time -> a No **failure**.
 - After enough failures **in a row**, the target becomes **unhealthy**. The LB stops sending users to it.
 - It keeps checking. After enough successes **in a row**, the target is **healthy** again and gets traffic back.
 
@@ -119,7 +119,7 @@ Every few seconds the load balancer sends a small request to each target, for ex
 | Interval | Time between two checks | 30 s | 30 s |
 | Success codes | Which HTTP codes mean "OK" | `200` | `200-399` |
 
-**Quick math:** With the defaults, a broken server becomes unhealthy after about 2 × 30 s = **~1 minute**. A fixed server becomes healthy after about 5 × 30 s = **~2.5 minutes**. In our labs we make it faster (interval 10 s, healthy threshold 2), so you can see it live.
+**Quick math:** With the defaults, a broken server becomes unhealthy after about 2 x 30 s = **~1 minute**. A fixed server becomes healthy after about 5 x 30 s = **~2.5 minutes**. In our labs we make it faster (interval 10 s, healthy threshold 2), so you can see it live.
 
 ### Target health states you will see in the console
 
@@ -132,11 +132,11 @@ Every few seconds the load balancer sends a small request to each target, for ex
 | `draining` | Target is being removed. Running requests are allowed to finish. |
 | `unavailable` | Health checks are turned off for this target group. |
 
-> 💡 **Tip:** Use a separate, light page like `/health.html` for health checks. Don't use a heavy page that calls the database on every check.
+> **Tip:** Use a separate, light page like `/health.html` for health checks. Don't use a heavy page that calls the database on every check.
 
 ---
 
-## 5. Where the load balancer sits — traffic flow
+## 5. Where the load balancer sits - traffic flow
 
 Students often ask: *"Does traffic go to the IGW first or to the load balancer first?"* Here is the full path.
 
@@ -154,9 +154,9 @@ Students often ask: *"Does traffic go to the IGW first or to the load balancer f
 
 - The servers don't need a public IP. Only the load balancer is public.
 - The server's security group should allow traffic **only from the load balancer's security group**, not from the whole internet.
-- An **internal** load balancer has no public IPs. It is used between your own tiers (for example, web tier → app tier).
+- An **internal** load balancer has no public IPs. It is used between your own tiers (for example, web tier -> app tier).
 
-> 🧪 In our labs we use the **default VPC** to keep it simple, so the servers sit in public subnets. But we still lock them down: their security group allows HTTP **only from the load balancer**.
+> Lab note: In our labs we use the **default VPC** to keep it simple, so the servers sit in public subnets. But we still lock them down: their security group allows HTTP **only from the load balancer**.
 
 ---
 
@@ -166,22 +166,22 @@ Students often ask: *"Does traffic go to the IGW first or to the load balancer f
 
 Think of a courier parcel.
 
-- **Layer 4 (Transport layer — TCP / UDP):** The LB reads only the **address label**: source IP, destination IP, port. It does **not** open the parcel. Very fast. → **Network Load Balancer**
-- **Layer 7 (Application layer — HTTP / HTTPS):** The LB **opens the parcel and reads the letter**: URL path, host name, headers, cookies, query string. Then it decides. Smarter, a little more work. → **Application Load Balancer**
+- **Layer 4 (Transport layer - TCP / UDP):** The LB reads only the **address label**: source IP, destination IP, port. It does **not** open the parcel. Very fast. -> **Network Load Balancer**
+- **Layer 7 (Application layer - HTTP / HTTPS):** The LB **opens the parcel and reads the letter**: URL path, host name, headers, cookies, query string. Then it decides. Smarter, a little more work. -> **Application Load Balancer**
 
 | Question | Layer 4 (NLB) | Layer 7 (ALB) |
 |---|---|---|
-| Can it see the URL path `/loans`? | ❌ No | ✅ Yes |
-| Can it route by host name (`api.mybank.com`)? | ❌ No | ✅ Yes |
+| Can it see the URL path `/loans`? | No No | Yes |
+| Can it route by host name (`api.mybank.com`)? | No No | Yes |
 | Protocols | TCP, UDP, TLS, TCP_UDP, QUIC | HTTP, HTTPS, gRPC, WebSocket |
-| Does the server see the real client IP? | ✅ Yes (client IP is kept by default for instance targets) | ❌ It sees the LB's IP. Real IP is in the `X-Forwarded-For` header. |
-| Static IP per AZ / Elastic IP? | ✅ Yes | ❌ No (use the DNS name) |
+| Does the server see the real client IP? | Yes (client IP is kept by default for instance targets) | No It sees the LB's IP. Real IP is in the `X-Forwarded-For` header. |
+| Static IP per AZ / Elastic IP? | Yes | No No (use the DNS name) |
 
 ---
 
 ## 7. The 3 types of load balancer
 
-| | **ALB** — Application | **NLB** — Network | **GWLB** — Gateway |
+| | **ALB** - Application | **NLB** - Network | **GWLB** - Gateway |
 |---|---|---|---|
 | OSI layer | Layer 7 | Layer 4 | Layer 3 (IP packets) |
 | Reads | HTTP request (path, host, headers) | IP + port | Every IP packet, all ports |
@@ -189,9 +189,9 @@ Think of a courier parcel.
 | Static IP | No | Yes (one per AZ, can use Elastic IP) | No (you use GWLB endpoints) |
 | Targets | Instance, IP, Lambda | Instance, IP, ALB | Instance, IP (the appliances) |
 | Security group on LB | Yes | Yes (only if added **at creation**) | No |
-| Read more | [ALB →](alb/README.md) | [NLB →](nlb/README.md) | [GWLB →](gwlb/README.md) |
+| Read more | [ALB ->](alb/README.md) | [NLB ->](nlb/README.md) | [GWLB ->](gwlb/README.md) |
 
-> ℹ️ There is also the **Classic Load Balancer (CLB)**. It is the old, previous-generation one. Don't use it for new work. You only need to know it exists.
+> Note: There is also the **Classic Load Balancer (CLB)**. It is the old, previous-generation one. Don't use it for new work. You only need to know it exists.
 
 ---
 
@@ -201,16 +201,16 @@ People get confused here. Ask these questions **in this order**:
 
 ```
 1. Do I need to send ALL traffic through a firewall / IDS / IPS appliance?
-       YES → GWLB
+       YES -> GWLB
 
 2. Is it HTTP / HTTPS, and do I want smart routing
    (by path, host name, header, cookie) or HTTPS offload, WAF, Lambda targets?
-       YES → ALB
+       YES -> ALB
 
 3. Is it TCP / UDP (not HTTP), OR do I need
    a static IP / Elastic IP, OR millions of connections with very low latency,
    OR the server must see the real client IP, OR I'm exposing a service with PrivateLink?
-       YES → NLB
+       YES -> NLB
 ```
 
 ### Real-world examples
@@ -232,21 +232,21 @@ All labs use the **AWS Console**. Every lab is self-contained: it creates everyt
 
 | # | Lab | What you prove |
 |---|---|---|
-| 1 | [ALB with MyBank — round robin, health checks, path routing](alb/lab/README.md) | Requests switch between Server A and Server B. A sick server is removed automatically. |
-| 2 | [NLB with MyBank — Layer 4, cross-zone, client IP](nlb/lab/README.md) | Same app at Layer 4. See how NLB behaves differently. |
-| — | [GWLB — concept and traffic flow only](gwlb/README.md) | No lab, because it needs a firewall appliance. |
+| 1 | [ALB with MyBank - round robin, health checks, path routing](alb/lab/README.md) | Requests switch between Server A and Server B. A sick server is removed automatically. |
+| 2 | [NLB with MyBank - Layer 4, cross-zone, client IP](nlb/lab/README.md) | Same app at Layer 4. See how NLB behaves differently. |
+| - | [GWLB - concept and traffic flow only](gwlb/README.md) | No lab, because it needs a firewall appliance. |
 
-👉 Then test yourself with the [**interview questions**](interview-questions.md).
+Then test yourself with the [**interview questions**](interview-questions.md).
 
 ---
 
-### 🚀 Keep Learning with Rahul Chaubey
+### Keep Learning with Rahul Chaubey
 
-| | |
+| Channel | Link |
 |---|---|
-| ▶️ **YouTube** | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
-| 🌐 **Website** | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
-| 💬 **Telegram** | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
-| 💼 **LinkedIn** | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
+| YouTube | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
+| Website | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
+| Telegram | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
+| LinkedIn | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
 
-⭐ If this repo helped you, give it a star — it helps other learners find it.
+If this repo helped you, give it a star. It helps other learners find it.

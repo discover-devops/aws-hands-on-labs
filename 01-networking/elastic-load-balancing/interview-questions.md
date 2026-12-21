@@ -2,7 +2,7 @@
 
 Short, clear answers. Try to answer by yourself first, then read.
 
-[← Back to Elastic Load Balancing](README.md)
+[<- Back to Elastic Load Balancing](README.md)
 
 ---
 
@@ -87,7 +87,7 @@ On the **listener** (HTTPS on ALB, TLS on NLB) with a certificate from **ACM**. 
 Internet-facing has public IPs and sits in **public subnets**. Internal has only private IPs and is used between tiers inside the VPC.
 
 **22. Does traffic go through the Internet Gateway before the load balancer?**
-Yes. Internet → **IGW** → **LB node in a public subnet** → target (private IP). The IGW is only the VPC door; it does not balance.
+Yes. Internet -> **IGW** -> **LB node in a public subnet** -> target (private IP). The IGW is only the VPC door; it does not balance.
 
 **23. What is a Gateway Load Balancer used for?**
 To send traffic **transparently** through a fleet of virtual appliances (firewall, IDS/IPS). It works at Layer 3, uses **GENEVE on port 6081**, and you reach it through **GWLB endpoints** placed as a next hop in route tables.
@@ -100,13 +100,13 @@ NLB balances **connections**, not requests. Your browser reuses the same TCP con
 
 ---
 
-### 🚀 Keep Learning with Rahul Chaubey
+### Keep Learning with Rahul Chaubey
 
-| | |
+| Channel | Link |
 |---|---|
-| ▶️ **YouTube** | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
-| 🌐 **Website** | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
-| 💬 **Telegram** | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
-| 💼 **LinkedIn** | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
+| YouTube | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
+| Website | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
+| Telegram | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
+| LinkedIn | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
 
-⭐ If this repo helped you, give it a star — it helps other learners find it.
+If this repo helped you, give it a star. It helps other learners find it.

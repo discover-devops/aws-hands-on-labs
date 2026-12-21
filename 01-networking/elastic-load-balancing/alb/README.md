@@ -1,6 +1,6 @@
-# Application Load Balancer (ALB) — Layer 7 Load Balancing on AWS
+# Application Load Balancer (ALB) - Layer 7 Load Balancing on AWS
 
-[← Back to Elastic Load Balancing](../README.md) · [Go to the ALB Lab →](lab/README.md)
+[<- Back to Elastic Load Balancing](../README.md) , [Go to the ALB Lab ->](lab/README.md)
 
 ---
 
@@ -20,20 +20,20 @@ ALB works at **Layer 7 (HTTP/HTTPS)**. It opens the request and reads it before 
 
 | Condition | Example |
 |---|---|
-| **Path** | `/loans/*` → loans target group |
-| **Host header** | `api.mybank.com` → API target group |
-| **HTTP header** | `User-Agent` contains `Mobile` → mobile target group |
-| **HTTP method** | `POST` → write servers |
-| **Query string** | `?version=beta` → beta target group |
-| **Source IP** | Office IP range → admin target group |
+| **Path** | `/loans/*` -> loans target group |
+| **Host header** | `api.mybank.com` -> API target group |
+| **HTTP header** | `User-Agent` contains `Mobile` -> mobile target group |
+| **HTTP method** | `POST` -> write servers |
+| **Query string** | `?version=beta` -> beta target group |
+| **Source IP** | Office IP range -> admin target group |
 
 ### What ALB can do (rule actions)
 
 | Action | Example |
 |---|---|
-| **Forward** | Send to a target group (or split by weight: 90% v1, 10% v2 — canary release) |
-| **Redirect** | `HTTP:80` → `HTTPS:443` |
-| **Fixed response** | Return `503 — Under maintenance` without touching any server |
+| **Forward** | Send to a target group (or split by weight: 90% v1, 10% v2 - canary release) |
+| **Redirect** | `HTTP:80` -> `HTTPS:443` |
+| **Fixed response** | Return `503 - Under maintenance` without touching any server |
 | **Authenticate** | Log in users with Cognito or any OIDC provider before forwarding |
 
 ### Rules are checked by priority
@@ -54,17 +54,17 @@ If nothing matches, the **default action** runs.
 
 ## Lab
 
-👉 [**ALB Lab — MyBank with Server A and Server B**](lab/README.md)
+[**ALB Lab - MyBank with Server A and Server B**](lab/README.md)
 
 ---
 
-### 🚀 Keep Learning with Rahul Chaubey
+### Keep Learning with Rahul Chaubey
 
-| | |
+| Channel | Link |
 |---|---|
-| ▶️ **YouTube** | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
-| 🌐 **Website** | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
-| 💬 **Telegram** | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
-| 💼 **LinkedIn** | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
+| YouTube | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
+| Website | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
+| Telegram | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
+| LinkedIn | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
 
-⭐ If this repo helped you, give it a star — it helps other learners find it.
+If this repo helped you, give it a star. It helps other learners find it.

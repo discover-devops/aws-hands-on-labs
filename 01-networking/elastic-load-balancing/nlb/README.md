@@ -1,6 +1,6 @@
-# Network Load Balancer (NLB) — Layer 4 Load Balancing on AWS
+# Network Load Balancer (NLB) - Layer 4 Load Balancing on AWS
 
-[← Back to Elastic Load Balancing](../README.md) · [Go to the NLB Lab →](lab/README.md)
+[<- Back to Elastic Load Balancing](../README.md) , [Go to the NLB Lab ->](lab/README.md)
 
 ---
 
@@ -20,7 +20,7 @@ NLB works at **Layer 4 (TCP / UDP / TLS)**. It reads only the **IP addresses and
 
 ![Layer 4 vs Layer 7](../diagrams/06-layer4-vs-layer7.drawio.svg)
 
-### How NLB picks a target — flow hash
+### How NLB picks a target - flow hash
 
 NLB balances **connections (flows)**, not requests.
 A flow is identified by protocol, source IP, source port, destination IP and destination port.
@@ -41,7 +41,7 @@ All packets of one flow go to **the same target**, until the connection closes o
 | Health check default | TCP (you can choose HTTP / HTTPS) |
 | TLS | Can terminate TLS with an ACM certificate |
 | Speed | Built for millions of requests per second with very low latency |
-| PrivateLink | NLB is the front of a **VPC endpoint service** — share your service privately with other VPCs/accounts |
+| PrivateLink | NLB is the front of a **VPC endpoint service** - share your service privately with other VPCs/accounts |
 
 ### ALB vs NLB in one line
 
@@ -49,17 +49,17 @@ All packets of one flow go to **the same target**, until the connection closes o
 
 ## Lab
 
-👉 [**NLB Lab — MyBank at Layer 4**](lab/README.md)
+[**NLB Lab - MyBank at Layer 4**](lab/README.md)
 
 ---
 
-### 🚀 Keep Learning with Rahul Chaubey
+### Keep Learning with Rahul Chaubey
 
-| | |
+| Channel | Link |
 |---|---|
-| ▶️ **YouTube** | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
-| 🌐 **Website** | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
-| 💬 **Telegram** | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
-| 💼 **LinkedIn** | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
+| YouTube | [Build Automate Architect](https://www.youtube.com/@BuildAutomateArchitect) |
+| Website | [rahulchaubeyconsulting.com](https://rahulchaubeyconsulting.com/) |
+| Telegram | [t.me/BuildAutomateArchitect](https://t.me/BuildAutomateArchitect) |
+| LinkedIn | [linkedin.com/in/chaubeyrahul](https://www.linkedin.com/in/chaubeyrahul/) |
 
-⭐ If this repo helped you, give it a star — it helps other learners find it.
+If this repo helped you, give it a star. It helps other learners find it.
