@@ -33,7 +33,7 @@ Before the cloud, every company bought and ran its own servers. That was slow, e
 
 ## What comes next
 
-After this module, go to [01 - Networking](../01-networking/README.md). Almost every AWS service lives inside a network (VPC), so networking comes first.
+After this module, go to [01 - AWS Account Setup and IAM](../01-iam-and-account-setup/README.md). Before we build anything, we make the account safe and set up budget alerts.
 
 ---
 

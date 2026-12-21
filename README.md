@@ -19,12 +19,13 @@ Written in **simple English**, for learners from all over the world.
 | # | Category | Topics | Status |
 |---|---|---|---|
 | 00 | [Cloud Fundamentals](00-cloud-fundamentals/README.md) | Life before cloud, what is cloud computing, virtualization, IaaS / PaaS / SaaS, deployment models, shared responsibility, Regions and AZs | Ready |
-| 01 | [Networking](01-networking/README.md) | VPC, Subnets, IGW, NAT Gateway, Peering, Transit Gateway, **Load Balancers (ALB, NLB, GWLB)** | In progress |
-| 02 | Compute | EC2, EBS, AMI, Auto Scaling, Lambda | Coming soon |
-| 03 | Storage | S3, EFS | Coming soon |
-| 04 | Database | RDS, DynamoDB | Coming soon |
-| 05 | Security | IAM, KMS, Secrets Manager | Coming soon |
-| 06 | AI Services | Amazon Bedrock, SageMaker basics | Coming soon |
+| 01 | [AWS Account Setup and IAM](01-iam-and-account-setup/README.md) | Free Tier, root user and MFA, budgets, IAM users, groups, roles, policies, Identity Center, CLI with aws login | Ready |
+| 02 | [Networking](02-networking/README.md) | VPC, CIDR, Subnets, IGW, NAT Gateway, Security Groups vs NACLs, Peering, Transit Gateway, Endpoints, **Load Balancers (ALB, NLB, GWLB)** | Ready |
+| 03 | Compute | EC2, EBS, AMI, Auto Scaling, Lambda | Coming soon |
+| 04 | Storage | S3, EFS | Coming soon |
+| 05 | Database | RDS, DynamoDB | Coming soon |
+| 06 | Security | KMS, Secrets Manager, CloudTrail, GuardDuty | Coming soon |
+| 07 | AI Services | Amazon Bedrock, SageMaker basics | Coming soon |
 
 ---
 

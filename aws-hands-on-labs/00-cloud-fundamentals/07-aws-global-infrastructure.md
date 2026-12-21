@@ -39,7 +39,7 @@ When you launch an EC2 instance, the first thing you choose (top-right of the co
 - AZs are **far enough apart** that a fire, flood or power cut in one does not affect the others.
 - They are **close enough** to be connected by fast, private, low-latency links.
 
-**Why it matters:** if you run your app in **two or more AZs**, it survives the failure of a whole data center. This is called **high availability**, and we use it in every lab, for example the [load balancer labs](../02-networking/elastic-load-balancing/README.md).
+**Why it matters:** if you run your app in **two or more AZs**, it survives the failure of a whole data center. This is called **high availability**, and we use it in every lab, for example the [load balancer labs](../01-networking/elastic-load-balancing/README.md).
 
 ---
 
