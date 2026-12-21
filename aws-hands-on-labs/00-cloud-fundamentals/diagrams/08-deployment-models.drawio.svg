@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="2200px" height="1100px" viewBox="0 0 2200 1100" content="&lt;mxfile host=&quot;drawio&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;08-deployment-models&quot; name=&quot;08-deployment-models&quot;&gt;&lt;mxGraphModel dx=&quot;2200&quot; dy=&quot;1100&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;2200&quot; pageHeight=&quot;1100&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;mxCell id=&quot;c3&quot; value=&quot;Public cloud&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#DAE8FC;strokeColor=#4A6FA5;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;40&quot; y=&quot;40&quot; width=&quot;1040&quot; height=&quot;480&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c4&quot; value=&quot;Company A&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;150&quot; width=&quot;300&quot; height=&quot;110&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c5&quot; value=&quot;Company B&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;320&quot; width=&quot;300&quot; height=&quot;110&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c6&quot; value=&quot;AWS / Azure / GCP&amp;lt;br&amp;gt;shared hardware,&amp;lt;br&amp;gt;isolated accounts&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFE6CC;strokeColor=#B07800;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;580&quot; y=&quot;160&quot; width=&quot;460&quot; height=&quot;260&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c9&quot; value=&quot;Private cloud&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#D5E8D4;strokeColor=#5A8A3C;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1120&quot; y=&quot;40&quot; width=&quot;1040&quot; height=&quot;480&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c10&quot; value=&quot;One company&amp;lt;br&amp;gt;only&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1170&quot; y=&quot;220&quot; width=&quot;340&quot; height=&quot;140&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c11&quot; value=&quot;Own data center&amp;lt;br&amp;gt;(VMware /&amp;lt;br&amp;gt;OpenStack)&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#D5E8D4;strokeColor=#5A8A3C;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1640&quot; y=&quot;170&quot; width=&quot;480&quot; height=&quot;240&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c13&quot; value=&quot;Hybrid cloud&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#E1D5E7;strokeColor=#7A5590;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;40&quot; y=&quot;560&quot; width=&quot;1040&quot; height=&quot;480&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c14&quot; value=&quot;On-premises&amp;lt;br&amp;gt;data center&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#333333;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;690&quot; width=&quot;380&quot; height=&quot;220&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c15&quot; value=&quot;AWS&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFE6CC;strokeColor=#B07800;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;680&quot; y=&quot;690&quot; width=&quot;360&quot; height=&quot;220&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c17&quot; value=&quot;Multi-cloud&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#B8962E;fontColor=#1A1A1A;rounded=1;arcSize=4;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1120&quot; y=&quot;560&quot; width=&quot;1040&quot; height=&quot;480&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c18&quot; value=&quot;AWS&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#FFE6CC;strokeColor=#B07800;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1160&quot; y=&quot;690&quot; width=&quot;300&quot; height=&quot;180&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c19&quot; value=&quot;Azure&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#DAE8FC;strokeColor=#4A6FA5;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1490&quot; y=&quot;690&quot; width=&quot;300&quot; height=&quot;180&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c20&quot; value=&quot;GCP&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=30;fontStyle=1;strokeWidth=2;fillColor=#D5E8D4;strokeColor=#5A8A3C;fontColor=#1A1A1A;rounded=1;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1820&quot; y=&quot;690&quot; width=&quot;300&quot; height=&quot;180&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c21&quot; value=&quot;Use more than one public cloud&quot; style=&quot;text;html=1;whiteSpace=wrap;fontFamily=Comic Sans MS;fontSize=28;fontStyle=1;fontColor=#222222;align=center;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;1140&quot; y=&quot;910&quot; width=&quot;1000&quot; height=&quot;100&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c7&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;curved=1;strokeWidth=2;strokeColor=#222222;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;c4&quot; target=&quot;c6&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c8&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;curved=1;strokeWidth=2;strokeColor=#222222;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;c5&quot; target=&quot;c6&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c12&quot; value=&quot;&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;curved=1;strokeWidth=2;strokeColor=#222222;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;c10&quot; target=&quot;c11&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;mxCell id=&quot;c16&quot; value=&quot;VPN /&amp;lt;br&amp;gt;Direct Connect&quot; style=&quot;sketch=1;curveFitting=1;jiggle=2;html=1;curved=1;strokeWidth=2;strokeColor=#222222;fontFamily=Comic Sans MS;fontSize=26;fontStyle=1;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;startArrow=classic;startFill=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;c14&quot; target=&quot;c15&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs/>
+<g>
+<rect x="0" y="0" width="2200" height="1100" fill="#FFFFFF"/>
+<rect x="41.5" y="41.5" width="1038" height="478" rx="8" fill="#DAE8FC"/>
+<path d="M39.2,38.5 C404.0,37.3 764.7,38.3 1080.7,38.1" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M38.0,39.7 C401.4,41.8 763.1,36.4 1078.1,38.2" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1080.6,42.0 C1084.3,205.5 1083.3,374.6 1080.3,519.5" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1078.4,38.3 C1076.1,208.0 1080.1,375.4 1079.2,521.4" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1080.2,518.1 C716.9,517.7 349.2,519.2 38.1,518.7" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1079.8,519.1 C714.3,520.3 353.0,523.3 41.3,520.9" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M41.0,519.1 C40.7,352.9 39.0,182.5 42.1,38.3" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M38.0,520.7 C42.1,351.1 41.8,185.2 41.2,40.3" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<text x="56.0" y="78.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="56.0" dy="0.0">Public cloud</tspan></text>
+<rect x="91.5" y="151.5" width="298" height="108" rx="14" fill="#FFFFFF"/>
+<path d="M90.4,149.8 C195.5,151.9 297.6,152.9 391.5,152.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M90.6,152.2 C195.0,152.4 297.4,149.7 391.4,149.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M388.5,148.3 C387.0,186.9 387.8,228.7 388.1,261.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M388.2,149.8 C390.0,190.3 388.8,227.8 390.2,261.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M389.4,261.7 C282.7,258.4 179.1,259.3 92.0,258.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M390.4,259.0 C283.4,259.7 182.2,261.0 87.8,259.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M90.1,260.5 C91.8,222.2 91.9,182.9 90.8,148.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M89.5,259.6 C87.5,219.8 87.6,182.0 88.3,150.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text x="240.0" y="215.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="240.0" dy="0.0">Company A</tspan></text>
+<rect x="91.5" y="321.5" width="298" height="108" rx="14" fill="#FFFFFF"/>
+<path d="M89.3,318.0 C190.6,317.1 294.5,321.3 387.8,318.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M90.5,318.5 C193.9,315.7 302.2,323.0 388.9,319.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M389.9,319.9 C388.7,357.0 389.9,394.5 388.2,428.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M387.9,322.0 C388.8,357.5 389.6,398.3 390.1,428.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M391.6,430.9 C283.0,432.5 180.0,432.1 88.9,429.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M389.3,428.8 C287.8,432.4 183.3,433.0 91.4,432.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M88.8,430.1 C87.3,390.0 88.3,352.3 89.4,317.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M92.0,429.8 C93.6,391.6 90.9,353.4 91.9,322.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text x="240.0" y="385.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="240.0" dy="0.0">Company B</tspan></text>
+<rect x="581.5" y="161.5" width="458" height="258" rx="14" fill="#FFE6CC"/>
+<path d="M578.7,158.7 C743.0,159.6 903.2,163.2 1040.5,161.8" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M578.2,160.7 C742.4,160.7 900.1,163.4 1041.8,161.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1039.3,161.3 C1039.5,255.3 1043.0,339.4 1042.1,419.5" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1038.4,158.5 C1036.7,253.1 1044.6,343.7 1041.8,421.3" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1039.3,420.2 C881.8,420.6 716.9,422.0 578.4,417.9" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1039.7,421.6 C877.3,419.0 716.8,420.3 581.4,418.7" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M578.9,419.6 C577.6,329.1 579.2,242.4 578.4,161.8" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M579.7,421.8 C580.0,326.4 579.4,236.1 580.0,160.1" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<text x="810.0" y="264.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="810.0" dy="0.0">AWS / Azure / GCP</tspan><tspan x="810.0" dy="36.0">shared hardware,</tspan><tspan x="810.0" dy="36.0">isolated accounts</tspan></text>
+<rect x="1121.5" y="41.5" width="1038" height="478" rx="8" fill="#D5E8D4"/>
+<path d="M1117.8,41.3 C1483.9,41.3 1844.9,40.5 2158.6,39.9" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1120.2,41.3 C1481.5,39.1 1849.0,40.6 2158.3,40.3" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2160.3,41.1 C2161.7,208.7 2161.4,377.7 2161.8,519.8" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2159.8,40.1 C2161.4,211.8 2163.4,375.5 2159.9,521.9" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2160.3,522.0 C1793.7,520.2 1429.7,517.4 1121.5,518.4" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2158.1,520.7 C1792.5,522.8 1433.6,518.6 1121.2,521.7" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1121.7,522.1 C1119.8,353.9 1123.6,188.7 1118.8,42.0" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1118.5,519.7 C1116.6,350.1 1121.4,179.6 1120.1,39.3" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<text x="1136.0" y="78.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="1136.0" dy="0.0">Private cloud</tspan></text>
+<rect x="1171.5" y="221.5" width="338" height="138" rx="14" fill="#FFFFFF"/>
+<path d="M1170.2,219.7 C1289.4,219.7 1403.1,223.3 1507.9,219.3" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1171.3,222.1 C1285.5,223.2 1405.3,216.9 1508.3,219.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1509.7,221.8 C1508.6,271.8 1511.2,318.7 1511.4,358.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1508.2,218.1 C1507.1,269.7 1510.7,318.6 1510.8,359.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1508.2,361.6 C1388.8,360.3 1270.5,365.0 1168.1,361.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1509.0,358.4 C1387.3,355.8 1268.2,356.3 1170.1,358.8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1169.2,359.1 C1169.9,308.6 1169.8,258.8 1171.1,219.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M1168.9,357.9 C1168.2,309.6 1172.4,259.7 1171.0,220.2" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text x="1340.0" y="282.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1340.0" dy="0.0">One company</tspan><tspan x="1340.0" dy="36.0">only</tspan></text>
+<rect x="1641.5" y="171.5" width="478" height="238" rx="14" fill="#D5E8D4"/>
+<path d="M1641.4,169.7 C1808.0,170.4 1977.9,174.8 2120.0,171.5" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1639.3,171.5 C1807.1,169.9 1972.9,167.9 2120.9,170.6" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2118.1,171.1 C2115.1,256.9 2121.6,338.6 2118.9,408.5" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2119.0,168.9 C2116.3,252.8 2117.2,341.2 2119.1,409.8" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2122.1,410.2 C1951.4,409.7 1779.8,410.5 1638.9,412.0" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2119.9,410.0 C1947.5,408.1 1779.8,409.2 1638.7,410.0" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1638.0,407.9 C1639.1,324.5 1640.8,241.8 1639.1,168.8" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1641.0,411.7 C1644.3,324.0 1641.7,243.1 1639.5,169.2" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<text x="1880.0" y="264.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1880.0" dy="0.0">Own data center</tspan><tspan x="1880.0" dy="36.0">(VMware /</tspan><tspan x="1880.0" dy="36.0">OpenStack)</tspan></text>
+<rect x="41.5" y="561.5" width="1038" height="478" rx="8" fill="#E1D5E7"/>
+<path d="M38.0,561.5 C405.2,563.7 765.7,561.0 1081.7,560.6" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M40.0,561.5 C405.2,564.6 770.4,563.0 1081.3,561.4" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M1078.8,557.9 C1075.5,729.1 1079.0,896.0 1078.4,1039.4" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M1080.6,560.8 C1082.7,729.7 1080.2,895.0 1080.0,1037.8" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M1080.7,1038.1 C713.4,1036.5 354.8,1036.3 41.0,1038.9" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M1081.1,1042.1 C716.5,1042.6 354.4,1041.2 40.0,1039.5" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M40.6,1038.1 C41.8,868.8 39.6,698.8 38.4,558.9" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<path d="M38.1,1039.0 C40.4,870.0 40.1,704.0 40.8,560.8" fill="none" stroke="#7A5590" stroke-width="2" stroke-linecap="round"/>
+<text x="56.0" y="598.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="56.0" dy="0.0">Hybrid cloud</tspan></text>
+<rect x="91.5" y="691.5" width="378" height="218" rx="14" fill="#FFFFFF"/>
+<path d="M89.9,688.3 C227.3,691.9 353.3,688.2 471.7,688.7" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M91.4,692.1 C221.5,694.5 354.0,690.6 469.8,689.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M468.4,690.1 C472.0,766.6 473.8,844.4 472.0,908.4" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M468.8,691.7 C465.6,767.3 469.2,841.6 469.9,907.9" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M468.4,909.3 C331.7,912.1 205.7,907.8 89.2,911.5" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M471.9,910.9 C337.8,909.4 209.8,910.3 91.8,909.1" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M89.4,909.7 C86.3,834.6 87.6,757.7 89.0,688.0" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<path d="M88.9,909.0 C88.4,835.2 92.5,757.0 90.0,688.6" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+<text x="280.0" y="792.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="280.0" dy="0.0">On-premises</tspan><tspan x="280.0" dy="36.0">data center</tspan></text>
+<rect x="681.5" y="691.5" width="358" height="218" rx="14" fill="#FFE6CC"/>
+<path d="M680.6,691.8 C808.8,687.7 935.4,690.3 1041.9,690.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M681.1,690.6 C809.8,686.7 931.5,687.6 1039.1,688.0" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1039.1,691.1 C1041.3,765.9 1041.6,842.8 1042.1,908.9" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1038.5,688.5 C1038.6,764.6 1041.6,848.4 1038.7,911.8" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1039.8,908.4 C912.1,905.1 784.9,906.3 678.6,908.2" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1040.3,911.7 C913.9,911.2 787.9,908.9 681.1,909.6" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M678.1,909.0 C679.5,832.7 683.5,752.5 682.1,688.4" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M679.0,908.9 C682.5,834.8 682.1,752.0 679.6,689.8" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<text x="860.0" y="810.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="860.0" dy="0.0">AWS</tspan></text>
+<rect x="1121.5" y="561.5" width="1038" height="478" rx="8" fill="#FFF2CC"/>
+<path d="M1117.9,560.9 C1484.0,556.6 1847.7,563.6 2161.7,559.9" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M1121.4,561.6 C1482.5,557.9 1850.1,561.2 2162.1,558.9" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M2161.9,561.0 C2161.1,729.5 2157.4,899.4 2160.6,1041.2" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M2158.8,561.8 C2156.5,726.9 2161.2,897.5 2160.6,1039.1" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M2158.3,1038.1 C1794.0,1036.7 1432.4,1035.8 1120.1,1040.4" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M2159.1,1039.8 C1799.2,1039.9 1431.0,1038.4 1122.0,1040.6" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M1122.0,1040.9 C1121.0,873.2 1119.4,700.9 1119.2,557.9" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<path d="M1120.7,1041.9 C1118.8,871.9 1120.8,700.7 1118.8,558.0" fill="none" stroke="#B8962E" stroke-width="2" stroke-linecap="round"/>
+<text x="1136.0" y="598.0" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="start"><tspan x="1136.0" dy="0.0">Multi-cloud</tspan></text>
+<rect x="1161.5" y="691.5" width="298" height="178" rx="14" fill="#FFE6CC"/>
+<path d="M1161.3,691.1 C1269.6,688.7 1373.0,687.3 1460.0,688.7" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1158.8,691.1 C1263.9,688.9 1366.8,691.1 1459.1,692.0" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1460.7,692.0 C1458.2,757.0 1457.0,813.6 1458.4,869.5" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1458.1,689.5 C1460.8,756.3 1463.2,816.0 1461.8,871.7" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1458.6,871.9 C1355.8,869.6 1249.3,867.8 1161.1,867.9" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1458.5,867.8 C1357.4,865.3 1252.6,866.5 1159.0,869.3" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1159.4,871.4 C1157.4,807.7 1160.0,746.7 1161.4,689.7" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<path d="M1158.6,869.4 C1159.2,807.8 1162.4,739.6 1161.7,687.9" fill="none" stroke="#B07800" stroke-width="2" stroke-linecap="round"/>
+<text x="1310.0" y="790.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1310.0" dy="0.0">AWS</tspan></text>
+<rect x="1491.5" y="691.5" width="298" height="178" rx="14" fill="#DAE8FC"/>
+<path d="M1488.0,688.1 C1596.3,691.6 1699.4,686.9 1791.8,688.9" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1492.0,690.5 C1594.5,688.9 1695.9,692.9 1789.0,691.0" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1791.8,690.6 C1790.3,752.5 1794.7,817.4 1792.0,867.9" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1789.5,688.9 C1792.1,750.4 1791.4,817.1 1789.7,870.0" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1791.4,871.2 C1684.6,869.4 1583.0,866.5 1490.5,869.2" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1788.7,871.1 C1680.0,870.5 1577.4,872.8 1488.9,868.1" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1491.7,872.1 C1488.3,807.7 1491.0,743.0 1489.0,688.2" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<path d="M1488.8,869.6 C1490.9,809.1 1491.0,742.2 1490.5,690.8" fill="none" stroke="#4A6FA5" stroke-width="2" stroke-linecap="round"/>
+<text x="1640.0" y="790.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1640.0" dy="0.0">Azure</tspan></text>
+<rect x="1821.5" y="691.5" width="298" height="178" rx="14" fill="#D5E8D4"/>
+<path d="M1821.5,689.1 C1928.0,686.8 2028.6,687.3 2120.3,689.4" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1818.5,691.7 C1923.3,694.8 2029.8,687.8 2120.3,689.2" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2121.4,690.7 C2121.5,754.7 2124.0,817.5 2122.2,868.3" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2118.0,689.1 C2120.9,752.4 2120.8,814.0 2118.3,868.6" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2121.6,869.8 C2019.2,867.1 1910.5,871.7 1818.9,871.2" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M2118.8,869.4 C2011.7,870.0 1909.7,866.5 1818.4,868.7" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1817.9,869.2 C1817.8,804.2 1821.7,743.1 1820.8,688.6" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<path d="M1818.1,868.2 C1819.4,803.5 1817.1,744.8 1819.5,690.2" fill="none" stroke="#5A8A3C" stroke-width="2" stroke-linecap="round"/>
+<text x="1970.0" y="790.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="1970.0" dy="0.0">GCP</tspan></text>
+<text x="1640.0" y="969.8" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="28" font-weight="bold" fill="#222222" text-anchor="middle"><tspan x="1640.0" dy="0.0">Use more than one public cloud</tspan></text>
+<path d="M389.7,226.7 Q483.8,244.3 580.0,255.7" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M389.4,227.6 Q484.1,241.0 580.0,255.7" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="580.0,255.7 554.6,263.0 557.9,241.3" fill="#222222" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<path d="M391.1,354.1 Q484.2,336.6 580.0,324.3" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M390.7,351.7 Q482.0,340.9 580.0,324.3" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="580.0,324.3 557.9,338.7 554.6,317.0" fill="#222222" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<path d="M1509.8,291.0 Q1574.4,292.3 1640.0,290.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M1509.9,289.0 Q1572.1,290.3 1640.0,290.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1640.0,290.0 1616.0,301.0 1616.0,279.0" fill="#222222" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<path d="M470.4,801.2 Q572.5,800.7 680.0,800.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M469.6,800.0 Q572.9,798.7 680.0,800.0" fill="none" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="680.0,800.0 656.0,811.0 656.0,789.0" fill="#222222" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="470.0,800.0 494.0,789.0 494.0,811.0" fill="#222222" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<rect x="458.8" y="765.8" width="232.4" height="68.4" fill="#FFFFFF" opacity="0.92"/>
+<text x="575.0" y="793.5" font-family="'Comic Sans MS','Comic Relief','Chalkboard SE',cursive" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle"><tspan x="575.0" dy="0.0">VPN /</tspan><tspan x="575.0" dy="31.2">Direct Connect</tspan></text>
+</g>
+</svg>
